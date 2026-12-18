@@ -1,0 +1,4 @@
+node_modules/
+.env
+mcp-servers.json
+npm-debug.log*

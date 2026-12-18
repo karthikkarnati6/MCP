@@ -1,0 +1,29 @@
+{
+  "servers": [
+    {
+      "name": "weather",
+      "transport": "stdio",
+      "command": "cmd.exe",
+      "args": ["/d", "/s", "/c", "npx -y @dangahagan/weather-mcp@latest"]
+    },
+    {
+      "name": "stocks",
+      "transport": "stdio",
+      "command": "cmd.exe",
+      "args": ["/d", "/s", "/c", "npx -y @mgcrea/mcp-yahoo-finance"]
+    },
+    {
+      "name": "cricket",
+      "transport": "stdio",
+      "command": "cmd.exe",
+      "args": ["/d", "/s", "/c", "npx -y cricketstudio-mcp"],
+      "env": { "CRICKETSTUDIO_NO_TELEMETRY": "1" }
+    },
+    {
+      "name": "internet",
+      "transport": "stdio",
+      "command": "cmd.exe",
+      "args": ["/d", "/s", "/c", "npx -y simple-web-search-mcp"]
+    }
+  ]
+}
